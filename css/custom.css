@@ -1,7 +1,7 @@
 :root {
-  /* Colours */
-  --color-bg: #cfceca; /* page background /*
-
+  /* background picture */
+  background-image: src("img/background_img.jpg");
+  background-size: cover;
   /* Header */
   --color-head-bg: #625e5c;
 
