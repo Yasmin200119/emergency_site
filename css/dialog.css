@@ -1,0 +1,78 @@
+dialog {
+  border: 0.5rem solid var(--color-btn-border);
+  background-color: var(--color-cta-btn-bg);
+  color: var(--color-btn-border);
+}
+
+dialog h3 {
+  color: white;
+}
+
+.cta_btn {
+  margin-top: 1rem;
+  padding: 0.8rem 1.2rem;
+  background-color: var(--color-cta-btn-bg);
+  color: var(--color-cta-btn-text);
+  border: 0.2rem solid var(--color-cta-border);
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#close_btn {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: var(--color-close-btn-bg);
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: var(--border-radius);
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+/* Fade-in animation for dialog - virker ikke  */
+
+.fadeIn {
+  animation: fadeIn 2s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+::backdrop {
+  backdrop-filter: blur(5px);
+}
+
+[popover] {
+  border: 0.3rem solid var(--color-btn-border);
+
+  button {
+    position: sticky;
+    top: 0;
+    justify-self: end;
+  }
+
+  &:popover-open {
+    display: grid;
+  }
+
+  &::backdrop {
+    background: rgba(128, 128, 128, 0.134);
+  }
+}
+
+:popover-open {
+  opacity: 1;
+  rotate: none;
+  @starting-style {
+    opacity: 0;
+    rotate: 10deg;
+  }
+}

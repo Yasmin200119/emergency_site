@@ -1,10 +1,10 @@
 /************************************* hotspots highlight ******************************/
 /* hotspot Earth */
 document
-  .querySelector("#hotspotEarth")
+  .querySelector("#hotspot_jorden")
   .addEventListener("mouseover", headHighlight);
 document
-  .querySelector("#hotspotEarth")
+  .querySelector("#hotspot_jorden")
   .addEventListener("mouseout", headUnHighlight);
 
 function headHighlight() {
@@ -17,36 +17,27 @@ function headUnHighlight() {
   this.style.fill = "#b20000ff";
 }
 
-document.querySelector("#hotspotEarth").addEventListener("click", clickHead);
+document.querySelector("#hotspot_jorden").addEventListener("click", clickEarth);
 
-function clickHead() {
+function clickEarth() {
   console.log("clickHead");
-}
-
-animateBoxes();
-
-function clickHead() {
-  console.log("clickHead");
-
   animateBoxes();
 
-  document.querySelector(".info-text > h2").textContent = "Earth";
-  document.querySelector(".placeholder").textContent =
-    "Vores tid på Jorden nærmer sig sin afslutning men universet åbner sine døre for os - og på den anden side  venter en ny begyndelse. Uni Home står klar til at hjælpe dig med at vælge dit næste hjem i universet. Vi har tre sikre destinationer: Månen, Venus og Jupiter. De har hver især deres egne unikke kvaliteter at tilbyde, hvilken en mon passer bedst til dig? og blot hvid at du er ikke alene i dette valg. Uni Home har din ryg - uanset hvor du vælger at starte forfra.";
-
-  document.querySelector("#efficiency").innerHTML = `<h3></h3>
+  document.querySelector(".info-text > h2").textContent = "Blive hjemme";
+  document.querySelector(".placeholder").textContent = "Jordens Undergang";
+  document.querySelector("#efficiency").innerHTML = `<h3>For</h3>
 <p>hej med dig</p>`;
 
-  document.querySelector("#requirement").innerHTML = `<h3>wow</h3>
-<p>køb en masse</p>`;
+  document.querySelector("#requirement").innerHTML = `<h3>Imod</h3>
+<p>Jorden er ved at gå under, så som forventet, ville at blive på jorden ende ud i tilintedgørelse sammen med jorden</p>`;
 }
 
 /* hotspot Jupiter */
 document
-  .querySelector("#hotspotJupiter")
+  .querySelector("#hotspot_jupiter")
   .addEventListener("mouseover", headHighlight);
 document
-  .querySelector("#hotspotJupiter")
+  .querySelector("#hotspot_jupiter")
   .addEventListener("mouseout", headUnHighlight);
 
 function headHighlight() {
@@ -59,35 +50,31 @@ function headUnHighlight() {
   this.style.fill = "#b20000ff";
 }
 
-document.querySelector("#hotspotJupiter").addEventListener("click", clickHead);
+document
+  .querySelector("#hotspot_jupiter")
+  .addEventListener("click", clickJupiter);
 
-function clickHead() {
-  console.log("clickHead");
-}
-
-animateBoxes();
-
-function clickHead() {
+function clickJupiter() {
   console.log("clickHead");
 
   animateBoxes();
 
   document.querySelector(".info-text > h2").textContent = "Jupiter";
-  document.querySelector(".placeholder").textContent = "blah blah";
+  document.querySelector(".placeholder").textContent = "Sæt kurs mod Jupiter";
 
-  document.querySelector("#efficiency").innerHTML = `<h3></h3>
-<p>hej med dig</p>`;
+  document.querySelector("#efficiency").innerHTML = `<h3>For</h3>
+<p>Uendelige storme og spektakulære ringe - oplev naturens mægtigste kræfter.</p>`;
 
-  document.querySelector("#requirement").innerHTML = `<h3>wow</h3>
-<p>køb en masse</p>`;
+  document.querySelector("#requirement").innerHTML = `<h3>Imod</h3>
+<p>For dem, der drømmer stort - en helt ny verden venter på opdagelse.</p>`;
 }
 
 /* hotspot Månen */
 document
-  .querySelector("#hotspotMoon")
+  .querySelector("#hotspot_moon")
   .addEventListener("mouseover", headHighlight);
 document
-  .querySelector("#hotspotMoon")
+  .querySelector("#hotspot_moon")
   .addEventListener("mouseout", headUnHighlight);
 
 function headHighlight() {
@@ -100,36 +87,30 @@ function headUnHighlight() {
   this.style.fill = "#b20000ff";
 }
 
-document.querySelector("#hotspotMoon").addEventListener("click", clickHead);
+document.querySelector("#hotspot_moon").addEventListener("click", clickMoon);
 
-function clickHead() {
-  console.log("clickHead");
-}
-
-animateBoxes();
-
-function clickHead() {
+function clickMoon() {
   console.log("clickHead");
 
   animateBoxes();
 
-  document.querySelector(".info-text > h2").textContent = "Moon";
-  document.querySelector(".placeholder").textContent = "blah blah";
+  document.querySelector(".info-text > h2").textContent = "Månen";
+  document.querySelector(".placeholder").textContent = "Uendelig nat";
 
-  document.querySelector("#efficiency").innerHTML = `<h3></h3>
-<p>hej med dig</p>`;
+  document.querySelector("#efficiency").innerHTML = `<h3>For</h3>
+<p>tæt på Jorden, men langt fra katastrofen - det bedste fra begge verdener.</p>`;
 
-  document.querySelector("#requirement").innerHTML = `<h3>wow</h3>
-<p>køb en masse</p>`;
+  document.querySelector("#requirement").innerHTML = `<h3>Imod</h3>
+<p>Hvis du elsker nat og stjerner er denne lokation perfekt</p>`;
 }
 
 /* hotspot Venus */
 
 document
-  .querySelector("#hotspotVenus")
+  .querySelector("#hotspot_venus")
   .addEventListener("mouseover", headHighlight);
 document
-  .querySelector("#hotspotVenus")
+  .querySelector("#hotspot_venus")
   .addEventListener("mouseout", headUnHighlight);
 
 function headHighlight() {
@@ -142,15 +123,9 @@ function headUnHighlight() {
   this.style.fill = "#b20000ff";
 }
 
-document.querySelector("#hotspotVenus").addEventListener("click", clickHead);
+document.querySelector("#hotspot_venus").addEventListener("click", clickVenus);
 
-function clickHead() {
-  console.log("clickHead");
-}
-
-animateBoxes();
-
-function clickHead() {
+function clickVenus() {
   console.log("clickHead");
 
   animateBoxes();
@@ -158,11 +133,11 @@ function clickHead() {
   document.querySelector(".info-text > h2").textContent = "Venus";
   document.querySelector(".placeholder").textContent = "blah blah";
 
-  document.querySelector("#efficiency").innerHTML = `<h3></h3>
-<p>hej med dig</p>`;
+  document.querySelector("#efficiency").innerHTML = `<h3>For</h3>
+<p>Mystiske landskaber og glødende atmosfære - et hjem med varme`;
 
-  document.querySelector("#requirement").innerHTML = `<h3>wow</h3>
-<p>køb en masse</p>`;
+  document.querySelector("#requirement").innerHTML = `<h3>Imod</h3>
+<p>forlænget charterferie</p>`;
 }
 
 /****************************************************************** Animated Boxes **************************/

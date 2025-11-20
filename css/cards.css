@@ -7,6 +7,17 @@
   border-radius: var(--border-radius);
   height: minmax(200px, min-content);
 }
+
+.daily_waitlist {
+  background-color: var(--color-card-bg);
+  padding: 40px 0 40px 20px;
+  border-radius: var(--border-radius);
+  height: minmax(200px, min-content);
+}
+.daily_waitlist .cta_btn {
+  justify-self: left;
+  width: 30%;
+}
 .daily_text {
   display: grid;
   grid-template-rows: repeat(3, min-content);

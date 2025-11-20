@@ -1,17 +1,18 @@
 :root {
-  /* background picture */
-  background-image: src("img/background_img.jpg");
-  background-size: cover;
+  /* Overall background */
+  --color-page-bg: #414141;
+
   /* Header */
-  --color-head-bg: #625e5c;
+  --color-head-bg: #ffffff;
 
   /* Logotype */
-  --color-logotype-bg: #2a2828;
+  --color-logotype-bg: #414141;
   --color-text-logotype: #c1bfb8;
   --font-logotype-size: 1rem;
 
   /* Global menu */
-  --color-menu-bg: #5a5b5e;
+  --color-menu-bg: #0d0053;
+
   /* Links */
   --color-link-bg: #78766e;
   --color-link-hover: #fff; /* used */
@@ -19,11 +20,11 @@
   --border-radius-links: 1px;
 
   /* Headlines og rubrik */
-  --font-h1-size: 1rem;
+  --font-h1-size: 3rem;
   --font-sub1-size: 1rem;
   --font-h2-size: 1rem;
   --font-h3-size: 1rem;
-  --color-headline-bg: #4b4545;
+  --color-textbox-bg: #8a8a8a8a;
   --color-headline-text-page: #42413d;
 
   /* Tekst */
@@ -39,6 +40,7 @@
   /* Cards */
   --color-card-bg: #8a8585;
   --color-cta-card-bg: #d5d2d0;
+
   /* news-cards */
   --color-news-bg: #dbdad4;
   --color-news-bg-inverted: #585a5e;
@@ -46,7 +48,7 @@
   --color-cta-newscard-bg-inverted: #7b7d83;
 
   /* Fonts */
-  --font-family-sans: ui-sans-serif;
+  --font-family-sans: "Play", sans-serif;
   /* --font-weight-light: 300;
   --font-weight-regular: 400;
   --font-weight-medium: 500;
@@ -55,7 +57,7 @@
   /* Text sizes */
   --logotype-size: 1rem;
   --headline1-size: 2rem;
-  --headline2-size: 1rem;
+  --headline2-size: 3rem;
   --headline3-size: 1rem;
   --bodytext-size: 1rem;
   --cta-text-size: 1rem;
@@ -63,7 +65,24 @@
   --form-submit-size: 1rem;
 
   /* Infographics */
-  --color-info-bg: #676161;
-  --color-infobox-1-bg: #cfcec6;
-  --color-infobox-2-bg: #969995;
+  --color-info-bg: #8a8a8a;
+  --color-infobox-1-bg: #ffc800;
+  --color-infobox-2-bg: #f57e00;
+
+  /* h2 text */
+  --color-headline-h2-text: #ffffff;
+
+  /* p tekst */
+  --color-boxtext-p: #ffffff;
+
+  /* dialog */
+
+  /* Call To Action button */
+  --color-cta-btn-bg: #0d0053;
+  --color-cta-btn-text: #ffffff;
+  --color-cta-border: #8a8a8a;
+
+  /* Close button */
+  --color-close-btn-text: #ffffff;
+  --color-close-btn-bg: #ffffff;
 }

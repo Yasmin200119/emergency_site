@@ -1,16 +1,14 @@
 html {
   font-family: var(--font-family-sans);
   color: var(--color-text);
+  background-color: var(--color-page-bg);
   height: 100%;
 }
 
 #main-disclamer {
-  height: 225px;
-  background-color: var(--color-head-bg);
   display: flex;
   justify-content: flex-start;
   align-items: center;
-  padding-left: 2rem;
   padding-bottom: 2%;
   margin-bottom: var(--margin-head-bottom);
 }
@@ -26,20 +24,19 @@ main section {
 }
 
 h1 {
-  font-size: var(--font-h1-size);
   font-weight: var(--font-weight-bold);
   color: var(--color-text-inverted);
-  margin: 5px 0;
+  margin: 5px;
+  padding-top: 10px;
   line-height: 1.3rem;
   text-align: left;
 }
 
 #instruction h1,
 #register h1 {
+  font-size: var(--headline1-size);
   margin: 40px 0 20px 0;
   padding: 15px 30px;
-  background-color: var(--color-head-bg);
-  font-size: var(--font-h2-size);
 }
 
 #instruction p {
@@ -103,13 +100,20 @@ nav a {
   margin-left: 1rem;
 }
 
+.logo img {
+  height: 5rem;
+  width: auto;
+  margin-bottom: 0.5rem;
+}
+
 /* Global menu */
 header nav li a {
   margin: 1.5rem;
   background-color: var(--color-link-bg);
-  color: var(--color-text);
+  color: var(--color-boxtext-p);
+  font-family: Play;
   font-size: var(--followup-text-size);
-  padding: 0.5rem 1rem;
+  padding: 1rem 1rem;
   border-radius: var(--border-radius-links);
 }
 

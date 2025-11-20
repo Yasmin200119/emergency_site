@@ -7,6 +7,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="stylesheet" href="css/reset.css" />
   <link rel="stylesheet" href="css/custom.css" />
+  <link rel="stylesheet" href="css/dialog.css" />
   <link rel="stylesheet" href="css/fonts.css" />
   <link rel="stylesheet" href="css/general.css" />
   <link rel="stylesheet" href="css/layout.css" />
@@ -14,6 +15,9 @@
   <link rel="stylesheet" href="css/cards.css" />
   <link rel="stylesheet" href="css/forms.css" />
   <link rel="icon" type="image/png" href="img/fav.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap" rel="">
   <title>Emergency Site</title>
 </head>
 
@@ -21,7 +25,7 @@
   <header>
     <nav>
       <div id="logotype-wrapper" class="logo">
-        <a href="index.html"> LOGO-TYPE </a>
+        <a href="index.html"> <img src="img/logo.webp" alt="logo"> </a>
       </div>
       <ul class="menu">
         <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
@@ -42,7 +46,12 @@
         <h2>Overskrift</h2>
         <p>Tekst</p>
       </article>
-      <form id="webform"></form>
+      <form id="webform">
+        <label for="fname">First name:</label><br>
+        <input type="text" id="fname" name="fname"><br>
+        <label for="lname">Last name:</label><br>
+        <input type="text" id="lname" name="lname">
+      </form>
     </section>
     <section id="form-summary">
       <h2>Summary</h2>
@@ -78,7 +87,9 @@
     </nav>
   </footer>
   <script src="js/burger.js"></script>
-  <!-- <script src="js/main.js"></script> -->
+  <script src="js/dialog.js"></script>
+  <script src="js/form.js"></script>
+  <script src="js/main.js"></script>
 </body>
 
 </html>

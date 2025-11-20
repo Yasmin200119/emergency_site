@@ -6,7 +6,7 @@
 ::before,
 ::after {
   box-sizing: border-box;
-  margin: 0;
+  /* margin: 0; */
   padding: 0;
 }
 
@@ -31,6 +31,7 @@ svg {
   display: block;
   width: 100%;
   height: auto;
+  padding: 15px;
 }
 
 label {
@@ -75,4 +76,11 @@ select,
   overflow: hidden;
   white-space: nowrap;
   clip-path: inset(100%);
+}
+
+#main-disclamer-content img {
+  display: block;
+  width: auto;
+  height: 300px;
+  object-fit: cover;
 }

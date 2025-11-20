@@ -1,119 +1,176 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="css/reset.css" />
-    <link rel="stylesheet" href="css/custom.css" />
-    <link rel="stylesheet" href="css/fonts.css" />
-    <link rel="stylesheet" href="css/general.css" />
-    <link rel="stylesheet" href="css/layout.css" />
-    <link rel="stylesheet" href="css/burger.css" />
-    <link rel="stylesheet" href="css/cards.css" />
-    <link rel="icon" type="image/png" href="img/fav.png" />
-    <title>Emergency Site</title>
-  </head>
-  <body id="frontpage">
-    <header>
-      <nav>
-        <div id="logotype-wrapper" class="logo">
-          <a href="index.html"> LOGO-TYPE </a>
-        </div>
-        <ul class="menu">
-          <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
-          <li><a class="menuItem" href="register.html">Indberet</a></li>
-        </ul>
-        <button class="burger">
-          <span class="line"></span>
-          <span class="line"></span>
-          <span class="line"></span>
-        </button>
-      </nav>
-    </header>
-    <section id="main-disclamer">
-      <div id="main-disclamer-content">
-        <img src="warning" alt="ICON" />
-        <div>
-          <h1>OVERSKRIFT</h1>
-          <p class="sub">Underrubrik</p>
-        </div>
-      </div>
-    </section>
-    <main>
-      <section id="daily">
-        <article class="daily_card">
-          <img src="" alt="teaser_img" />
-          <div class="daily_text">
-            <h2>Teaser</h2>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat
-              magnam ducimus ea, sed minima asperiores.
-            </p>
-            <a href="" class="cta_btn">Se mere</a>
-          </div>
-        </article>
-        <article class="daily_card">
-          <img src="" alt="teaser_img" />
-          <div class="daily_text">
-            <h2>Teaser</h2>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat
-              magnam ducimus ea, sed minima asperiores.
-            </p>
-            <a href="" class="cta_btn">Se mere</a>
-          </div>
-        </article>
-      </section>
-      <section id="breaking">
-        <article class="news_card">
-          <h3>Nyhed</h3>
-          <p>Lorem ipsum dolor sit, sed minima asperiores.</p>
-          <img src="" alt="news_img" />
-          <a class="cta_btn" href="">Læs mere</a>
-        </article>
-        <article class="news_card">
-          <h3>Nyhed</h3>
-          <p>Lorem ipsum dolor sit, sed minima asperiores.</p>
-          <img src="" alt="news_img" />
-          <a class="cta_btn" href="">Læs mere</a>
-        </article>
-        <article class="news_card">
-          <h3>Nyhed</h3>
-          <p>Lorem ipsum dolor sit, sed minima asperiores.</p>
-          <img src="" alt="news_img" />
-          <a class="cta_btn" href="">Læs mere</a>
-        </article>
-      </section>
-    </main>
 
-    <footer>
-      <nav class="some">
-        <ul>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-        </ul>
-      </nav>
-      <nav class="another">
-        <ul>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-        </ul>
-      </nav>
-      <nav class="yetanother">
-        <ul>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-        </ul>
-      </nav>
-    </footer>
-    <script src="js/burger.js"></script>
-    <!-- <script src="js/main.js"></script> -->
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/custom.css" />
+  <link rel="stylesheet" href="css/dialog.css" />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/general.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/burger.css" />
+  <link rel="stylesheet" href="css/cards.css" />
+  <link rel="icon" type="image/png" href="img/fav.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap" rel="stylesheet">
+  <title>Emergency Site</title>
+</head>
+
+<body id="frontpage">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html"> <img src="img/logo.webp" alt="logo"> </a>
+      </div>
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
+        <li><a class="menuItem" href="register.html">Indberet</a></li>
+      </ul>
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+  <section id="main-disclamer">
+    <div id="main-disclamer-content">
+      <img src="img/hero_img.png" alt="ICON" class="et hus">
+      <div>
+        <h1 class="h1_index">UNI HOME</h1>
+        <p class="sub">Pionerer i rumkolonier - virksomheden, der har bygget dit nye hjem blandt stjernerne.</p>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!--*************************************** daily card 1 **********************************************-->
+    <section id="daily">
+      <article class="daily_card">
+        <img src="img/dailyCard_1.webp" alt="Jorden der er forladt og tom for liv" />
+        <div class="daily_text">
+          <h2>JORDEN ER FORTID</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat
+            magnam ducimus ea, sed minima asperiores.
+          </p>
+          <a href="" class="cta_btn">Se mere</a>
+        </div>
+      </article>
+
+      <!--*************************************** daily card 2 **********************************************-->
+      <article class="daily_waitlist">
+        <div class="daily_text">
+          <h2>VENTELISTE</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat
+            magnam ducimus ea, sed minima asperiores.
+          </p>
+          <a href="" class="cta_btn">Se mere</a>
+        </div>
+      </article>
+    </section>
+
+    <!--*************************************** news card 1 **********************************************-->
+    <section id="breaking">
+      <article class="news_card">
+        <h3>Fremtidens samfund starter blandt stjernerne</h3>
+        <p>Hos Uni Home tror vi på, at menneskehedens overlevelse afhænger af vores evne til at bygge nyt - ikke bare på
+          Jorden.</p>
+        <img src="img/newsCard_1.webp" alt="Uni Home der er igang med at bygge de første ting i rummet" />
+
+        <!--dialogbox-->
+
+        <dialog id="dialog1">
+          <form method="dialog">
+            <h3> djjdjdndjjdjdjd </h3>
+            <button id="close_btn1">Luk knap</button>
+          </form>
+        </dialog>
+        <button class="cta_btn" id="cta_open1">Læs mere</button>
+
+      </article>
+
+      <!--*************************************** news card 2 **********************************************-->
+      <article class="news_card">
+        <h3>Nyhed</h3>
+        <p>Lorem ipsum dolor sit, sed minima asperiores.</p>
+        <img src="img/newsCard_2.webp" alt="et rumskib som flyver igennem en asteroidebælte" />
+
+        <!--dialogbox-->
+
+        <dialog id="dialog2">
+          <form method="dialog">
+            <h3> djjdjdndjjdjdjd </h3>
+            <button id="close_btn2">Luk knap</button>
+          </form>
+        </dialog>
+        <button class="cta_btn" id="cta_open2">Læs mere</button>
+      </article>
+
+      <!--*************************************** news card 3 **********************************************-->
+      <article class="news_card">
+        <h3>Fredelige </h3>
+        <p>For over tyve år siden opdagede astronomer en sværm fredelige, bioluminescerende rumvæsener i Jupiters øvre
+          magnetosfære: Stjernedrømmerne. De ligner gennemsigtige, lysvævede vandmænd og bevæger sig langs energistrømme
+          som
+          “rumstrømsridere”. Uni Homes sensorer registrerede deres pulserende lysmønstre, som forskere tolker som en
+          form for
+          kommunikation. Da et observationsskib nærmede sig, svarede de med harmoniske lysimpulser — en kosmisk hilsen.
+          Oplevelsen
+          beskrives som levende nordlys i rummet. Opdagelsen udvidede forståelsen af liv i ekstreme miljøer og gjorde
+          Stjernedrømmerne til et symbol på håb og fred i det ydre solsystem.</p>
+
+        <img src="img/newsCard_3.webp" alt="Stjernedrømmer som svæver rundt omkring jupiter" />
+
+        <!--dialogbox-->
+        <dialog id="dialog3">
+          <form method="dialog">
+            <h3> djjdjdndjjdjdjd </h3>
+            <button id="close_btn3">Luk knap</button>
+          </form>
+        </dialog>
+        <button class="cta_btn" id="cta_open3">Læs mere</button>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <nav class="some">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="another">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="yetanother">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/burger.js"></script>
+  <script src="js/dialog.js"></script>
+  <script src="js/form.js"></script>
+  <script src="js/main.js"></script>
+
+
+</body>
+
 </html>
