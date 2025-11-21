@@ -23,13 +23,16 @@ function clickEarth() {
   console.log("clickHead");
   animateBoxes();
 
-  document.querySelector(".info-text > h2").textContent = "Blive hjemme";
-  document.querySelector(".placeholder").textContent = "Jordens Undergang";
-  document.querySelector("#efficiency").innerHTML = `<h3>For</h3>
-<p>hej med dig</p>`;
+  document.querySelector(".info-text > h2").textContent = "Jorden";
+  document.querySelector(".placeholder").textContent =
+    "Hvis du vælger at blive";
+  document.querySelector("#efficiency").innerHTML = `<h3>Jorden i Frit Fal</h3>
+<p>Jorden kæmper med ustoppelige klimaforandringer, ressourcekollaps og ekstreme vejrfænomener. At blive betyder at leve med stadig ringere levevilkår og ingen garanti for overlevelse.</p>`;
 
-  document.querySelector("#requirement").innerHTML = `<h3>Imod</h3>
-<p>Jorden er ved at gå under, så som forventet, ville at blive på jorden ende ud i tilintedgørelse sammen med jorden</p>`;
+  document.querySelector(
+    "#requirement"
+  ).innerHTML = `<h3>Den Sidste Advarsel</h3>
+<p>Forbliver du på Jorden, vælger du en fremtid præget af usikkerhed og forværrende livsforhold. Pionererne anbefaler kun at blive, hvis ingen anden mulighed eksisterer.</p>`;
 }
 
 /* hotspot Jupiter */
@@ -62,11 +65,15 @@ function clickJupiter() {
   document.querySelector(".info-text > h2").textContent = "Jupiter";
   document.querySelector(".placeholder").textContent = "Sæt kurs mod Jupiter";
 
-  document.querySelector("#efficiency").innerHTML = `<h3>For</h3>
-<p>Uendelige storme og spektakulære ringe - oplev naturens mægtigste kræfter.</p>`;
+  document.querySelector(
+    "#efficiency"
+  ).innerHTML = `<h3>Universets Knudepunkt</h3>
+<p>Jupiters orbitale kolonier kombinerer energioverskud, stabil bosættelse og et stærkt forskningsmiljø. Et valg for dem, der vil leve, lære og lede.</p>`;
 
-  document.querySelector("#requirement").innerHTML = `<h3>Imod</h3>
-<p>For dem, der drømmer stort - en helt ny verden venter på opdagelse.</p>`;
+  document.querySelector(
+    "#requirement"
+  ).innerHTML = `<h3>Nyt Håb i Gasgiganten</h3>
+<p>Med møderne med de fredelige Stjernedrømmere og adgang til enorme ressourcefelter er Jupiter blevet et symbol på håb, vækst og en ny begyndelse.</p>`;
 }
 
 /* hotspot Månen */
@@ -97,11 +104,13 @@ function clickMoon() {
   document.querySelector(".info-text > h2").textContent = "Månen";
   document.querySelector(".placeholder").textContent = "Uendelig nat";
 
-  document.querySelector("#efficiency").innerHTML = `<h3>For</h3>
-<p>tæt på Jorden, men langt fra katastrofen - det bedste fra begge verdener.</p>`;
+  document.querySelector("#efficiency").innerHTML = `<h3>Tættest på Hjem</h3>
+<p>Månens kolonier tilbyder en stabil overgang fra Jorden. Med korte rejsetider og moden infrastruktur er den det mest tilgængelige valg for familier og førstegangs-kolonister..</p>`;
 
-  document.querySelector("#requirement").innerHTML = `<h3>Imod</h3>
-<p>Hvis du elsker nat og stjerner er denne lokation perfekt</p>`;
+  document.querySelector(
+    "#requirement"
+  ).innerHTML = `<h3>Sikkerhed og Stabilitet</h3>
+<p>Lav tyngdekraft, energieffektive bygningssystemer og en robust forbindelse til det menneskelige netværk gør Månen til et trygt og praktisk sted at starte et nyt liv.</p>`;
 }
 
 /* hotspot Venus */
@@ -133,11 +142,15 @@ function clickVenus() {
   document.querySelector(".info-text > h2").textContent = "Venus";
   document.querySelector(".placeholder").textContent = "blah blah";
 
-  document.querySelector("#efficiency").innerHTML = `<h3>For</h3>
-<p>Mystiske landskaber og glødende atmosfære - et hjem med varme`;
+  document.querySelector(
+    "#efficiency"
+  ).innerHTML = `<h3>Liv Over Skytoppene</h3>
+<p>De svævende kolonier i Venus øvre atmosfære byder på jordlignende forhold, rig solenergi og banebrydende teknologi. Ideel for dem, der søger innovation og udforskning.`;
 
-  document.querySelector("#requirement").innerHTML = `<h3>Imod</h3>
-<p>forlænget charterferie</p>`;
+  document.querySelector(
+    "#requirement"
+  ).innerHTML = `<h3>Modige Vælger Venus</h3>
+<p>På trods af planetens barske overflade tilbyder de højtliggende byer en sikker, selvforsynende og visionær livsstil</p>`;
 }
 
 /****************************************************************** Animated Boxes **************************/

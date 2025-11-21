@@ -17,7 +17,7 @@
   <link rel="icon" type="image/png" href="img/fav.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap" rel="">
+  <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap" rel="stylesheet">
   <title>Emergency Site</title>
 </head>
 
@@ -40,51 +40,97 @@
   </header>
 
   <main>
-    <h1>INDBERET</h1>
+    <h1>VENTELISTE</h1>
     <section id="form-section">
       <article id="form-info">
-        <h2>Overskrift</h2>
-        <p>Tekst</p>
+        <h2>Skriv dig på i god tid, hvis du skal nå med til en af de nye verdener</h2>
       </article>
+
       <form id="webform">
-        <label for="fname">First name:</label><br>
-        <input type="text" id="fname" name="fname"><br>
-        <label for="lname">Last name:</label><br>
-        <input type="text" id="lname" name="lname">
+        <div class="form-grid">
+
+          <!--Navne-felt -->
+
+          <div class="form-group">
+            <label for="name">Fulde Navn</label>
+            <input id="name" name="full name" type="text" />
+          </div>
+
+          <!--Nummer-felt -->
+
+          <div class="form-group">
+            <label for="nummer">Telefon nummer</label>
+            <span class="instruktion">Skal indeholde 8 tal</span>
+            <input id="nummer" name="nummer" type="text" required />
+            <span class="fejlmeddelelse"></span>
+          </div>
+
+          <!--Email-felt -->
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <span class="instruktion">Skal indeholde et @ tegn</span>
+            <input id="email" name="email" type="email" required />
+            <span class="fejlmeddelelse"></span>
+          </div>
+
+          <!--Alder-felt -->
+
+          <div class="form-group">
+            <label for="alder">Alder</label>
+            <input id="alder" name="alder" type="number" min="0" required />
+          </div>
+
+          <!-- Planetvalg med checkboxes -->
+
+          <div class="form-group">
+            <label>Vælg hvor du ønsker bolig:</label>
+
+            <label>
+              <input type="checkbox" name="planet[]" value="jupiter" />
+              Jupiter
+            </label>
+
+            <label>
+              <input type="checkbox" name="planet[]" value="moon" />
+              Månen
+            </label>
+
+            <label>
+              <input type="checkbox" name="planet[]" value="venus" />
+              Venus
+            </label>
+          </div>
+
+          <div class="form-group">
+            <label>Accepter vilkår og betingelser:</label>
+            <input type="checkbox" required />
+          </div>
+
+        </div>
+
+        <div class="form-group">
+          <button type="submit">Send</button>
+        </div>
       </form>
+
+
     </section>
     <section id="form-summary">
       <h2>Summary</h2>
       <article>
-        <p class="placeholder">Opsummering</p>
+        <p class="placeholder">Bliv blandt de første til at få adgang til nye boliger i vores rumkolonier. Tilmeld dig
+          ventelisten, så vi kan holde dig
+          opdateret om ledige pladser og kommende muligheder på Jupiter, Månen og Venus. Det er hurtigt, nemt og gratis
+          at
+          reservere din plads i fremtidens kosmiske hjem.</p>
       </article>
     </section>
   </main>
   <footer>
-    <nav class="some">
-      <ul>
-        <li><a href="">link</a></li>
-        <li><a href="">link</a></li>
-        <li><a href="">link</a></li>
-        <li><a href="">link</a></li>
-      </ul>
-    </nav>
-    <nav class="another">
-      <ul>
-        <li><a href="">link</a></li>
-        <li><a href="">link</a></li>
-        <li><a href="">link</a></li>
-        <li><a href="">link</a></li>
-      </ul>
-    </nav>
-    <nav class="yetanother">
-      <ul>
-        <li><a href="">link</a></li>
-        <li><a href="">link</a></li>
-        <li><a href="">link</a></li>
-        <li><a href="">link</a></li>
-      </ul>
-    </nav>
+    <div class="footer">
+      <p>&copy; 2024 Uni Home. All rights reserved.</p>
+    </div>
   </footer>
   <script src="js/burger.js"></script>
   <script src="js/dialog.js"></script>

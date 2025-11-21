@@ -26,7 +26,6 @@
 .daily_text h2 {
   background-color: var(--color-headline-bg);
   color: var(--color-text-inverted);
-  padding: calc(1.1rem / 1.5) 0 calc(1.1rem / 2) 1rem;
   margin: 0 0 0.5rem 0;
 }
 .daily_text p {
@@ -34,6 +33,7 @@
   margin: 0 0 1rem 0;
 }
 .daily_text .cta_btn {
+  background-color: ;
   justify-self: left;
   width: 80%;
 }
@@ -58,6 +58,8 @@
 }
 .news_card h3 {
   margin: 0.5rem 0 0 0;
+  padding-bottom: 1rem;
+  padding-top: 1rem;
 }
 .news_card p {
   margin: 0 0 1rem 0;
@@ -85,19 +87,31 @@
 .cta_btn {
   display: inline-block;
   padding: 0.4rem 1rem;
-  background-color: var(--color-cta-card-bg);
+  background-color: var(--color-cta-newscard-bg);
   color: var(--color-text-inverted);
   text-decoration: none;
   width: max-content;
   border-radius: var(--border-radius);
+  transition: color 0.2s ease;
 }
+
+.cta_btn:hover {
+  color: #4db8ff; /* eller hvilken farve du ønsker */
+}
+
 .news_card .cta_btn {
   background-color: var(--color-cta-newscard-bg);
 }
 .news_card:nth-of-type(2n) .cta_btn {
   background-color: var(--color-cta-newscard-bg-inverted);
   color: var(--color-text);
+  transition: color 0.2s ease;
 }
+
+.news_card:nth-of-type(2n) .cta_btn:hover {
+  color: #4db8ff; /* eller hvilken farve du ønsker */
+}
+
 .cta_btn:after {
   content: "\2192";
   margin-left: 1rem;

@@ -1,6 +1,6 @@
 dialog {
   border: 0.5rem solid var(--color-btn-border);
-  background-color: var(--color-cta-btn-bg);
+  background-color: #585a5e;
   color: var(--color-btn-border);
 }
 
@@ -19,16 +19,20 @@ dialog h3 {
   cursor: pointer;
 }
 
-#close_btn {
+#close_btn1,
+#close_btn2,
+#close_btn3 {
   margin-top: 1rem;
   margin-bottom: 1rem;
   padding: 0.5rem 1rem;
   background-color: var(--color-close-btn-bg);
-  color: rgb(0, 0, 0);
-  border: none;
+  color: #bb4df7;
+  background-color: #dae1e9;
+  border: 0.2rem solid var(--color-close-btn-border);
   border-radius: var(--border-radius);
   font-size: 0.9rem;
   cursor: pointer;
+  place-self: center;
 }
 
 /* Fade-in animation for dialog - virker ikke  */
@@ -75,4 +79,11 @@ dialog h3 {
     opacity: 0;
     rotate: 10deg;
   }
+}
+
+dialog p {
+  color: white;
+  font-size: 1rem;
+  max-width: 50ch;
+  line-height: 1.5rem;
 }

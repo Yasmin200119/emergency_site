@@ -79,6 +79,6 @@ footer ul {
     grid-column: 1 / -1;
   }
   footer {
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr;
   }
 }

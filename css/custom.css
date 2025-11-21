@@ -6,12 +6,12 @@
   --color-head-bg: #ffffff;
 
   /* Logotype */
-  --color-logotype-bg: #414141;
+  --color-logotype-bg: #1a1a1a;
   --color-text-logotype: #c1bfb8;
   --font-logotype-size: 1rem;
 
   /* Global menu */
-  --color-menu-bg: #0d0053;
+  --color-menu-bg: #1a1a1a;
 
   /* Links */
   --color-link-bg: #78766e;
@@ -29,7 +29,7 @@
 
   /* Tekst */
   --color-text: #000;
-  --color-text-inverted: #cdccc4;
+  --color-text-inverted: #ffffff;
 
   /*  Marginer */
   --margin-head-bottom: 5px;
@@ -56,8 +56,8 @@
 
   /* Text sizes */
   --logotype-size: 1rem;
-  --headline1-size: 2rem;
-  --headline2-size: 3rem;
+  --headline1-size: 2.5rem;
+  --headline2-size: 2rem;
   --headline3-size: 1rem;
   --bodytext-size: 1rem;
   --cta-text-size: 1rem;
@@ -66,11 +66,12 @@
 
   /* Infographics */
   --color-info-bg: #8a8a8a;
-  --color-infobox-1-bg: #ffc800;
-  --color-infobox-2-bg: #f57e00;
+  --color-infobox-1-bg: #f7784d;
+  --color-infobox-2-bg: #f7784d;
 
   /* h2 text */
   --color-headline-h2-text: #ffffff;
+  --headline-color-form-summary: #ffffff;
 
   /* p tekst */
   --color-boxtext-p: #ffffff;
@@ -80,9 +81,10 @@
   /* Call To Action button */
   --color-cta-btn-bg: #0d0053;
   --color-cta-btn-text: #ffffff;
-  --color-cta-border: #8a8a8a;
+  --color-cta-border: #f7784d;
 
   /* Close button */
   --color-close-btn-text: #ffffff;
-  --color-close-btn-bg: #ffffff;
+  --color-close-btn-bg: #dae1e9;
+  --color-close-btn-border: #bb4df7;
 }
